@@ -21,6 +21,7 @@ from AUVDataset import AUVDataset
 # Set random seeds for reproducibility
 np.random.seed(1)
 torch.manual_seed(1)
+torch.use_deterministic_algorithms(True)
 
 # Matplotlib settings
 plt.rcParams["figure.figsize"] = [8, 6]
